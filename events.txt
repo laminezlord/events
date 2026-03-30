@@ -1,0 +1,83 @@
+ 1. Event in JavaScript
+
+Definition:
+An event is an action or occurrence in the browser that the JavaScript can respond to.
+
+5 Real-life Browser Event Examples:
+
+Clicking a button (click)
+Typing in a text box (input)
+Submitting a form (submit)
+Moving the mouse over an element (mouseover)
+Pressing a key (keydown)
+2. Event Listeners
+
+Definition:
+An event listener is a JavaScript function that waits for an event to occur on a specific element and executes code in response.
+
+Difference: onclick vs addEventListener()
+
+Feature	onclick	addEventListener()
+Multiple handlers	Only 1 allowed	Multiple allowed
+Overwrites previous	Yes	No
+Flexible event types	No	Yes
+
+Why addEventListener is preferred:
+
+Allows multiple event handlers on the same element
+Supports event capturing and bubbling
+More flexible and modern
+3. Types of Events
+
+1. Click Event
+
+Triggered when a user clicks an element.
+button.addEventListener('click', () => { alert('Button clicked!'); });
+
+2. Input Event
+
+Triggered when the value of an input changes.
+input.addEventListener('input', (e) => { console.log(e.target.value); });
+
+3. Submit Event
+
+Triggered when a form is submitted.
+form.addEventListener('submit', (e) => { e.preventDefault(); alert('Form submitted'); });
+4. The Event Object
+
+Definition:
+The event object is automatically passed to an event handler and contains details about the event.
+
+5 Properties:
+
+target – The element that triggered the event
+type – Type of event (click, input)
+currentTarget – Element the listener is attached to
+preventDefault() – Stops default browser behavior
+stopPropagation() – Stops the event from bubbling/capturing
+
+Importance:
+
+Provides info about the event
+Lets you control behavior dynamically
+5. preventDefault()
+
+Definition:
+
+Stops the browser’s default action for an event.
+
+2 Real-world Scenarios:
+
+Preventing form submission to validate input first
+Preventing a link from navigating so you can handle it in JavaScript
+6. Form Validation
+
+Definition:
+Form validation ensures that user input meets certain rules before being processed.
+
+Difference: HTML vs JavaScript Validation
+
+Feature	HTML Validation	JavaScript Validation
+Done by	Browser automatically	Custom scripts by developer
+Flexibility	Limited	Highly customizable
+Feedback	Basic messages	Can show advanced alerts, inline messages, or styles
